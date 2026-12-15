@@ -1844,6 +1844,18 @@
 "modis": "MODIS_NRT",
 "viirs": "VIIRS_NOAA20_NRT",
 "viirs_sat": "NOAA20",
-"fetched_at": "2026-12-13T17:53:14Z"
+"fetched_at": "2026-12-15T23:15:09Z"
+},
+"2026-12-14": {
+"modis": "MODIS_NRT",
+"viirs": "VIIRS_NOAA20_NRT",
+"viirs_sat": "NOAA20",
+"fetched_at": "2026-12-15T23:15:09Z"
+},
+"2026-12-15": {
+"modis": "MODIS_NRT",
+"viirs": "VIIRS_NOAA20_NRT",
+"viirs_sat": "NOAA20",
+"fetched_at": "2026-12-15T23:15:10Z"
 }
 }
